@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:12:18Z",
+  "updated": "2026-12-17T17:08:29Z",
   "books": [
     {
       "id": "2996046",
@@ -2031,6 +2031,19 @@
     }
   ],
   "movies": [
+    {
+      "id": "1296218",
+      "title": "过年",
+      "author": "1991-02-12(中国大陆) / 赵丽蓉 / 李保田 / 葛优 / 六小龄童 / 丁嘉丽 / 胡亚捷 / 谭晓燕 / 梁天 / 马晓晴 / 王丽云 / 中国大陆 / 黄健中 / 101分钟 / 剧情 / 家庭 / 姜一 Yi Jiang / 汉语普通话",
+      "cover": "https://img3.doubanio.com/view/photo/l_ratio_poster/public/p2206392237.jpg",
+      "url": "https://movie.douban.com/subject/1296218/",
+      "rating": 5,
+      "tags": [],
+      "comment": "如果有亲历或是目睹过，就明白有多真实。有时候一部电影拍成这样，对一些人来说就是把自己的生活拍出来而已，所以也就再没什么好评说分析的空间了。我是那个小孩，但比他要沉默内向早熟懂事得多，唯一的不同也是遗憾，就是我爷爷不像程子那样有伴且最后自驾游了。大概也是因为还要留着照顾我吧。人生在世难得心境悠远，讨厌什么就远离什么吧，这片我大概不敢再看第二遍了。看到很多说不真实的差评，真是让人唏嘘，不知从何说起。中国人有时候过年都说恭喜发财，我不喜欢这个寒暄，非常讨厌的那种。小时候邻居拜年都是说新年快乐的。",
+      "date": "2026-12-17",
+      "status": "collect",
+      "category": "movie"
+    },
     {
       "id": "36404279",
       "title": "马斯克 / Musk",
@@ -7806,7 +7819,7 @@
     {
       "id": "1299510",
       "title": "死亡实验 / Das Experiment",
-      "author": "2001-03-08 / 莫里兹·布雷多 / 克里斯蒂安·贝克尔 / 奥列佛·斯托科斯基 / 沃坦·维尔克·默林 / Danny Richter / 尤斯图斯·冯·多赫纳尼 / 尼基·冯·坦珀霍夫 / 蒂莫·迪尔克斯 / 玛伦·艾格特 / 安德丽亚·萨瓦兹 / 德国 / 奥利弗·希施比格尔 / 114分钟 / 死亡实验 / 剧情 / 惊悚 / Christoph Darnstädt / Don Bohlinger / Mario Giordano / 德语",
+      "author": "2001-03-08 / 莫里兹·布雷多 / 克里斯蒂安·贝克尔 / 奥列佛·斯托科斯基 / 沃坦·维尔克·默林 / Danny Richter / 尤斯图斯·冯·多赫纳尼 / 尼基·冯·坦珀霍夫 / 蒂莫·迪尔克斯 / 玛伦·艾格特 / 安德丽亚·萨瓦兹 / 德国 / 奥利弗·希施比格尔 / 陈明玉 / 114分钟 / 死亡实验 / 剧情 / 惊悚 / Christoph Darnstädt / Don Bohlinger / Mario Giordano / 德语",
       "cover": "https://img3.doubanio.com/view/photo/l_ratio_poster/public/p2497503957.jpg",
       "url": "https://movie.douban.com/subject/1299510/",
       "rating": 4,
