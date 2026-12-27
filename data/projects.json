@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-03",
+  "updated": "2026-12-27",
   "items": [
     {
       "id": "qdii-indices",
@@ -259,6 +259,148 @@
       ],
       "group": "研究",
       "featured": false
+    }
+  ],
+  "videos": [
+    {
+      "bvid": "BV1To25zWEEE",
+      "title": "了解你的指数｜纳指100成分股图鉴 01–50",
+      "topic": "指数图鉴",
+      "date": "2026-12-27",
+      "duration": "30:21"
+    },
+    {
+      "bvid": "BV1deSJzsEt3",
+      "title": "了解你的指数｜标普500成分股图鉴 001–050",
+      "topic": "指数图鉴",
+      "date": "2026-12-26",
+      "duration": "30:08"
+    },
+    {
+      "bvid": "BV1hHSEzyENK",
+      "title": "[冀津] 河北上市企业TOP10 VS 天津上市企业TOP10",
+      "topic": "企业对比",
+      "date": "2026-12-26",
+      "duration": "04:02"
+    },
+    {
+      "bvid": "BV12iUUzXEjY",
+      "title": "[闽黔] 福建上市企业TOP10 VS 贵州上市企业TOP10",
+      "topic": "企业对比",
+      "date": "2026-12-23",
+      "duration": "04:02"
+    },
+    {
+      "bvid": "BV1q1SNzDEk4",
+      "title": "美国政治权力的演变：历届白宫、参众两院与最高法院（1789–2026）",
+      "topic": "美国政治",
+      "date": "2026-12-22",
+      "duration": "10:01"
+    },
+    {
+      "bvid": "BV1cNSFzCE9y",
+      "title": "[辽渝] 辽宁上市企业TOP10 VS 重庆上市企业TOP10",
+      "topic": "企业对比",
+      "date": "2026-12-21",
+      "duration": "04:06"
+    },
+    {
+      "bvid": "BV1GrUszwEkq",
+      "title": "[湘赣] 湖南上市企业TOP10 VS 江西上市企业TOP10",
+      "topic": "企业对比",
+      "date": "2026-12-20",
+      "duration": "04:02"
+    },
+    {
+      "bvid": "BV1GrUszwEQg",
+      "title": "[陕豫] 陕西上市企业TOP10 VS 河南上市企业TOP10",
+      "topic": "企业对比",
+      "date": "2026-12-20",
+      "duration": "04:02"
+    },
+    {
+      "bvid": "BV162Uxz2E9Q",
+      "title": "[浙皖] 浙江上市企业TOP10 VS 安徽上市企业TOP10",
+      "topic": "企业对比",
+      "date": "2026-12-20",
+      "duration": "04:02"
+    },
+    {
+      "bvid": "BV17om9zDEb1",
+      "title": "[粤台] 广东上市企业TOP10 VS 台湾上市企业TOP10",
+      "topic": "企业对比",
+      "date": "2026-12-17",
+      "duration": "03:52"
+    },
+    {
+      "bvid": "BV1EvmRz9Egm",
+      "title": "[俄以] 俄罗斯上市企业TOP10 VS 以色列上市企业TOP10",
+      "topic": "企业对比",
+      "date": "2026-12-17",
+      "duration": "03:52"
+    },
+    {
+      "bvid": "BV1ckmSzyEnG",
+      "title": "[鄂川] 湖北上市企业TOP 10 VS 四川上市企业TOP 10",
+      "topic": "企业对比",
+      "date": "2026-12-16",
+      "duration": "03:34"
+    },
+    {
+      "bvid": "BV1vym1zdE2y",
+      "title": "[京沪] 北京上市企业TOP10 VS 上海上市企业TOP10",
+      "topic": "企业对比",
+      "date": "2026-12-16",
+      "duration": "03:52"
+    },
+    {
+      "bvid": "BV1pGm2zqEcz",
+      "title": "[苏鲁] 江苏上市企业TOP10 VS 山东上市企业TOP10",
+      "topic": "企业对比",
+      "date": "2026-12-16",
+      "duration": "03:52"
+    },
+    {
+      "bvid": "BV1d2UMzXE3m",
+      "title": "[英联邦] 加拿大上市企业TOP 10 VS 印度上市企业TOP 10",
+      "topic": "企业对比",
+      "date": "2026-12-15",
+      "duration": "03:52"
+    },
+    {
+      "bvid": "BV1fvUKzpEzF",
+      "title": "[昭和与汉江] 日本上市企业TOP10 VS 韩国上市企业TOP10",
+      "topic": "企业对比",
+      "date": "2026-12-15",
+      "duration": "03:52"
+    },
+    {
+      "bvid": "BV1J9UNzHEGD",
+      "title": "[欧陆双擎] 法国上市企业TOP10 VS 德国上市企业TOP10",
+      "topic": "企业对比",
+      "date": "2026-12-15",
+      "duration": "03:52"
+    },
+    {
+      "bvid": "BV1Btk6zeEaq",
+      "title": "[数据雷达图] 战后美国国会党团综合实力Top30",
+      "topic": "美国政治",
+      "date": "2026-12-03",
+      "duration": "13:55"
+    },
+    {
+      "bvid": "BV1LtyzzYEzX",
+      "title": "[数据可视化] 人类文明现代科技的全球版图",
+      "topic": "科技",
+      "date": "2026-11-25",
+      "duration": "31:03"
+    },
+    {
+      "bvid": "BV1gMy3zkExL",
+      "title": "[雷达图] 近6年109套新高考历史试卷质量丨试卷大测评",
+      "topic": "教育",
+      "date": "2026-11-22",
+      "duration": "40:21"
     }
   ]
 }
