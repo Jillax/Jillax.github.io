@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:40:05Z",
+  "updated": "2026-12-31T18:32:13Z",
   "books": [
     {
       "id": "2996046",
@@ -2031,6 +2031,19 @@
     }
   ],
   "movies": [
+    {
+      "id": "36787273",
+      "title": "沙丘3 / Dune: Part Three",
+      "author": "2026-12-15(中国台湾) / 2026-12-18(美国) / 2026-12-31(中国大陆) / 提莫西·查拉梅 / 赞达亚 / 杰森·莫玛 / 哈维尔·巴登 / 丽贝卡·弗格森 / 弗洛伦丝·皮尤 / 罗伯特·帕丁森 / 安雅·泰勒-乔伊 / 伊萨赫·德·班克尔 / 乔什·布洛林 / 美国 / 丹尼斯·维伦纽瓦 / 150分钟 / 沙丘3 / 剧情 / 动作 / 科幻 / 冒险 / 丹尼斯·维伦纽瓦 Denis Villeneuve / 布莱恩·K·沃恩 Brian K. Vaughan / 英语",
+      "cover": "https://img9.doubanio.com/view/photo/l_ratio_poster/public/p2937021716.jpg",
+      "url": "https://movie.douban.com/subject/36787273/",
+      "rating": 5,
+      "tags": [],
+      "comment": "剧情3审美5，看不够+1\n很好的跨年礼物，线下影院存在的意义。\n特别喜欢维伦纽瓦的沙丘系列，巧合的是21年沙丘1的时候我刚上高中，24沙丘2我高考毕业，26年马上回高中实习。人这一生能看到多少部这种系列，绝对是屈指可数又可遇不可求的",
+      "date": "2026-12-31",
+      "status": "collect",
+      "category": "movie"
+    },
     {
       "id": "1296218",
       "title": "过年",
@@ -4465,7 +4478,7 @@
     {
       "id": "26600660",
       "title": "分裂 / Split",
-      "author": "2016-12-26(奇幻电影节) / 2017-01-20(美国) / 詹姆斯·麦卡沃伊 / 安雅·泰勒-乔伊 / 贝蒂·巴克利 / 海莉·露·理查森 / 杰西卡·苏拉 / 丽兹·科菲 / 布拉德·威廉姆·亨克 / 塞巴斯蒂安·阿塞勒斯 / 尼尔·赫夫 / 尤基·华盛顿 / 美国 / www.splitmovie.com / M·奈特·沙马兰 / 117分钟 / 分裂 / 犯罪 / 悬疑 / 惊悚 / M·奈特·沙马兰 M. Night Shyamalan / 英语",
+      "author": "2016-09-26(奇幻电影节) / 2017-01-20(美国) / 詹姆斯·麦卡沃伊 / 安雅·泰勒-乔伊 / 贝蒂·巴克利 / 海莉·露·理查森 / 杰西卡·苏拉 / 丽兹·科菲 / 布拉德·威廉姆·亨克 / 塞巴斯蒂安·阿塞勒斯 / 尼尔·赫夫 / 尤基·华盛顿 / 美国 / www.splitmovie.com / M·奈特·沙马兰 / 117分钟 / 分裂 / 犯罪 / 悬疑 / 惊悚 / M·奈特·沙马兰 M. Night Shyamalan / 英语",
       "cover": "https://img9.doubanio.com/view/photo/l_ratio_poster/public/p2412064264.jpg",
       "url": "https://movie.douban.com/subject/26600660/",
       "rating": 4,
@@ -8261,7 +8274,7 @@
     {
       "id": "1400829",
       "title": "我的舅舅 / Mon oncle",
-      "author": "1958-05-10 / 让·皮埃尔·佐拉 / 吕西安·弗雷吉斯 / 贝蒂·施奈德 / 让-弗朗索瓦·马夏尔 / Yvonne Arnaud / Alain Bécourt / 尼古拉·巴塔伊 / 爱德华·弗朗科姆 / 丹尼斯·佩罗讷 / Nicole Regnault / 法国 / 意大利 / 雅克·塔蒂 / 116分钟 / 我的舅舅 / 喜剧 / Jacques Lagrange / 让·洛奥特 Jean L'Hôte / 雅克·塔蒂 Jacques Tati / 法语",
+      "author": "1958-05-09(戛纳电影节) / 1958-05-10(法国) / 让·皮埃尔·佐拉 / 吕西安·弗雷吉斯 / 贝蒂·施奈德 / 让-弗朗索瓦·马夏尔 / Yvonne Arnaud / Alain Bécourt / 尼古拉·巴塔伊 / 爱德华·弗朗科姆 / 丹尼斯·佩罗讷 / Nicole Regnault / 法国 / 意大利 / 雅克·塔蒂 / 116分钟 / 我的舅舅 / 喜剧 / Jacques Lagrange / 让·洛奥特 Jean L'Hôte / 雅克·塔蒂 Jacques Tati / 法语",
       "cover": "https://img3.doubanio.com/view/photo/l_ratio_poster/public/p685838678.jpg",
       "url": "https://movie.douban.com/subject/1400829/",
       "rating": 4,
@@ -13463,7 +13476,7 @@
     {
       "id": "35638875",
       "title": "Some Junk Tapes From Outer Space",
-      "author": "Corn Wave / 2020-07-15 / 专辑 / 摇滚",
+      "author": "Corn Wave / 2020-07-15 / 专辑 / 数字(Digital) / 摇滚",
       "cover": "https://img3.doubanio.com/view/subject/l/public/s34027029.jpg",
       "url": "https://music.douban.com/subject/35638875/",
       "rating": 5,
@@ -14230,7 +14243,7 @@
     {
       "id": "27080175",
       "title": "我的一个道姑朋友",
-      "author": "双笙 / 2017-06-21 / 单曲 / 流行",
+      "author": "双笙 / 2017-06-21 / 单曲 / 数字(Digital) / 流行",
       "cover": "https://img3.doubanio.com/view/subject/l/public/s29485793.jpg",
       "url": "https://music.douban.com/subject/27080175/",
       "rating": 4,
@@ -15179,7 +15192,7 @@
     {
       "id": "1466242",
       "title": "Mirage",
-      "author": "Camel / 1974 / 专辑 / Audio CD / 摇滚",
+      "author": "Camel / 1974-03-01 / 专辑 / Audio CD / 摇滚",
       "cover": "https://img3.doubanio.com/view/subject/l/public/s4524088.jpg",
       "url": "https://music.douban.com/subject/1466242/",
       "rating": 5,
@@ -16024,7 +16037,7 @@
     {
       "id": "2350786",
       "title": "讨好自己",
-      "author": "王菲 / 1994 / 引进版 / CD / 流行",
+      "author": "王菲 / 1994-01-01 / 引进版 / CD / 流行",
       "cover": "https://img9.doubanio.com/view/subject/l/public/s2954234.jpg",
       "url": "https://music.douban.com/subject/2350786/",
       "rating": 4,
